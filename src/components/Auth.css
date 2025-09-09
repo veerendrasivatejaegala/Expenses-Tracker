@@ -1,0 +1,32 @@
+.auth-container {
+  max-width: 300px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-container input {
+  margin: 8px 0;
+  padding: 10px;
+}
+
+.auth-container button {
+  margin-top: 10px;
+  padding: 10px;
+  background: royalblue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.toggle-text {
+  margin-top: 10px;
+  color: darkblue;
+  cursor: pointer;
+}

@@ -1,0 +1,36 @@
+.expenses-container {
+  max-width: 400px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.expenses-container form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.expenses-container input {
+  padding: 8px;
+  flex: 1;
+}
+
+.expenses-container button {
+  padding: 8px 16px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.expenses-list {
+  list-style: none;
+  padding: 0;
+}
+
+.expenses-list li {
+  background: #f4f4f4;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+}
